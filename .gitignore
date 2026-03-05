@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+out/
+
+# Packaged extension files
+*.vsix
+
+# macOS
+.DS_Store
+
+# VS Code local settings
+.vscode/settings.json
+
+# Claude Code local state
+.claude/
+
+# Logs
+*.log
+npm-debug.log*

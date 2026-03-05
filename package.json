@@ -1,0 +1,65 @@
+{
+  "name": "faaaah",
+  "displayName": "FAAAAH - Command Failure Sound",
+  "description": "Screams FAAAAH at you every time a terminal command fails.",
+  "version": "1.0.2",
+  "publisher": "SyedZawwarAhmed",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.93.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "sound",
+    "fail",
+    "terminal",
+    "faaaah",
+    "meme"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "faah.play",
+        "title": "FAAAAH: Test the sound"
+      }
+    ],
+    "configuration": {
+      "title": "FAAAAH",
+      "properties": {
+        "faah.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable FAAAAH sound on test failure"
+        },
+        "faah.volume": {
+          "type": "number",
+          "default": 0.8,
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Volume level (0.0 = silent, 1.0 = full)"
+        },
+        "faah.watchTasks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Also trigger when VS Code tasks fail"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.93.0",
+    "typescript": "^5.0.0"
+  }
+}
